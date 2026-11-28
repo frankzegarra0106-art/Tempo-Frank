@@ -297,6 +297,41 @@ input::selection,textarea::selection{background:rgba(var(--accRGB),.45);color:#f
 .player .lrow .dot{max-width:58px}
 .player .lrow .dot.l2{height:55px}.player .lrow .dot.l1,.player .lrow .dot.l0{height:38px}
 
+/* v14: compact Practice so Play always fits above the tab bar */
+#v-practice{gap:9px}
+#v-practice .head{min-height:38px}
+#v-practice .head h2{font-size:20px}
+#v-practice .head .icon{width:40px;height:40px}
+#v-practice .dots{height:62px}
+#v-practice .dot.l2{height:60px}#v-practice .dot.l1,#v-practice .dot.l0{height:40px}
+#v-practice .hint{margin-top:-4px;font-size:10px}
+#v-practice .step{width:52px;height:52px;font-size:24px}
+#v-practice .big{font-size:88px}
+#v-practice .bpmlbl{font-size:10px}
+#v-practice .tname{font-size:13px;margin-top:2px}
+#v-practice .fine button{padding:6px 0;width:56px;font-size:13px}
+#v-practice input[type=range]{height:28px}
+#v-practice .card{padding:9px 10px;gap:8px}
+#v-practice .sig button{width:40px;height:28px;font-size:18px}
+#v-practice .sn,#v-practice .slash{font-size:32px}
+#v-practice .seg button{padding:5px 0 4px}
+#v-practice .seg .sym{font-size:17px}
+#v-practice .transport{gap:10px;margin-top:4px}
+#v-practice .tap{height:60px;border-radius:16px}
+#v-practice .rst{width:54px;height:54px}
+#v-practice .play{width:74px;height:74px}
+#v-practice .play svg{width:32px;height:32px}
+#toSong{padding:8px;font-size:13px}
+/* short screens: tighten further */
+@media (max-height:700px){
+  #v-practice .hint{display:none}
+  #v-practice .dots{height:46px}
+  #v-practice .dot.l2{height:44px}#v-practice .dot.l1,#v-practice .dot.l0{height:30px}
+  #v-practice .big{font-size:70px}
+  #v-practice .fine{display:none}
+  #v-practice .tname{display:none}
+}
+
 /* installed app: respect notch and home bar */
 .view{padding-top:calc(12px + env(safe-area-inset-top));padding-bottom:calc(var(--tabh) + 18px + env(safe-area-inset-bottom))}
 .tabs{height:calc(var(--tabh) + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom)}
@@ -469,7 +504,7 @@ input::selection,textarea::selection{background:rgba(var(--accRGB),.45);color:#f
   <div class="toggle"><span>Mantener pantalla encendida</span><button class="sw" id="wakeSw"></button></div>
   <button class="ghost" id="testSnd" style="flex:none">🔊 Probar sonido</button>
   <div class="note" id="sndInfo" style="text-align:center"></div>
-  <div class="note" style="text-align:center;color:var(--acc2)">Versión 13</div>
+  <div class="note" style="text-align:center;color:var(--acc2)">Versión 14</div>
   <div class="note">En iPhone, si no escuchas nada, desactiva el modo silencio. Para instalarla: en Safari toca ••• → Compartir → “Añadir a pantalla de inicio”.</div>
 </div>
 
